@@ -3,14 +3,14 @@
 카카오톡 핫딜방·스레드 프로필에 올리는 **쿠팡 파트너스 / 토스쇼핑 쉐어링크 핫딜 모음 페이지**입니다.
 GitHub Pages로 서비스되며, 상품은 `deals.json` 파일 하나만 고치면 페이지에 바로 반영됩니다.
 
-- 페이지 주소: **https://sonamusl.github.io/hotdeal/**
-- 저장소: https://github.com/sonamusl/hotdeal
+- 페이지 주소: **https://sonamusl.github.io/**
+- 저장소: https://github.com/sonamusl/sonamusl.github.io
 
 ---
 
 ## 매일 상품 바꾸는 방법 (제일 쉬운 길)
 
-1. https://github.com/sonamusl/hotdeal/edit/main/deals.json 을 엽니다.
+1. https://github.com/sonamusl/sonamusl.github.io/edit/main/deals.json 을 엽니다.
 2. 아래 표를 보고 상품 이름·가격·링크만 바꿔 줍니다.
 3. `updatedAt`을 오늘 날짜로, `priceCheckedAt`을 가격을 확인한 날짜로 고칩니다.
 4. 페이지 아래쪽 **Commit changes** 버튼을 누릅니다.
