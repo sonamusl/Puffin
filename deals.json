@@ -2,8 +2,8 @@
   "siteTitle": "오늘의 핫딜 모음",
   "tagline": "쿠팡·토스쇼핑, 자주 사는 것만 골라 담았어요",
   "updatedAt": "2026-12-02",
-  "priceCheckedAt": "2026-11-23",
-  "priceNote": "표시된 가격은 2026년 11월 23일 확인 기준입니다. 특가는 하루 만에 바뀌거나 조기 종료될 수 있으니 주문 전에 상품 페이지에서 금액을 꼭 확인해 주세요.",
+  "priceCheckedAt": "2026-12-02",
+  "priceNote": "표시된 가격은 2026년 12월 2일 밤 11시 반 확인 기준입니다. 특가는 하루 만에 바뀌거나 조기 종료될 수 있으니 주문 전에 상품 페이지에서 금액을 꼭 확인해 주세요.",
   "sections": [
     {
       "id": "coupang",
@@ -12,63 +12,63 @@
       "deals": [
         {
           "id": "c1",
-          "emoji": "🌾",
-          "name": "곰곰x농협 소중한 우리쌀 삼광미 상등급 10kg",
-          "shortName": "우리쌀 삼광미 10kg",
-          "price": "30,890",
-          "listPrice": "59,000",
-          "discount": 47,
-          "meta": "골드박스 93% 판매 · 품절 임박",
-          "desc": "국내산 삼광미, 밥맛 좋고 10kg이라 두고두고 드세요",
-          "url": "https://link.coupang.com/a/iTXdtF4Yi4"
+          "emoji": "🍙",
+          "name": "광천김 참 재래도시락 김 5g x 64개",
+          "shortName": "광천김 도시락김 64개",
+          "price": "17,990",
+          "listPrice": "29,900",
+          "discount": 39,
+          "meta": "와우회원가 · 리뷰 15.4만 · 91% 판매됨",
+          "desc": "한 봉 280원꼴, 밥에 싸 먹기 좋은 국내산 도시락김",
+          "url": "https://link.coupang.com/a/i9MUMqXKH6"
         },
         {
           "id": "c2",
           "emoji": "🌸",
-          "name": "피죤 강력탈취 섬유유연제 핑크로즈 3.1L x 4개",
-          "shortName": "피죤 섬유유연제 3.1L x4",
-          "price": "13,600",
-          "listPrice": "28,200",
-          "discount": 51,
-          "meta": "한 통 3,400원꼴 · 넉넉하게 4통",
-          "desc": "땀 냄새까지 잡는 강력탈취, 빨래방향제 따로 필요 없어요",
-          "url": "https://link.coupang.com/a/iTXeB3sPMO"
+          "name": "르샤트라1802 드라이시트 섬유유연제 피오니부케 120매",
+          "shortName": "르샤트라 드라이시트 120매",
+          "price": "7,660",
+          "listPrice": "17,900",
+          "discount": 57,
+          "meta": "와우회원가 · 리뷰 10.2만 · 한 달 2만명+ 구매",
+          "desc": "한 장 64원꼴, 건조기·실내건조 둘 다 좋아요",
+          "url": "https://link.coupang.com/a/i9MV0rJTX2"
         },
         {
           "id": "c3",
-          "emoji": "🥛",
-          "name": "매일두유 99.9 플레인 190ml x 24개",
-          "shortName": "매일두유 190ml x24",
-          "price": "13,200",
-          "listPrice": "31,200",
-          "discount": 57,
-          "meta": "한 팩 550원 · 하루 한 팩 습관",
-          "desc": "99.9% 국산 콩, 설탕 넣지 않은 담백한 플레인",
-          "url": "https://link.coupang.com/a/iTXf330E1c"
+          "emoji": "🧺",
+          "name": "퍼실 딥클린 초미세세탁 파워젤 맥스 드럼용 액체세제 2.5L",
+          "shortName": "퍼실 액체세제 2.5L",
+          "price": "11,490",
+          "listPrice": "31,900",
+          "discount": 63,
+          "meta": "와우회원가 · 리뷰 9,163 · 한 달 7,000명+ 구매",
+          "desc": "100ml당 460원꼴, 드럼 세탁기 전용 고농축",
+          "url": "https://link.coupang.com/a/i9MWSwtsES"
         },
         {
           "id": "c4",
-          "emoji": "🧻",
-          "name": "크리넥스 데코 앤 소프트 화장지 3겹 38m x 24롤",
-          "shortName": "크리넥스 3겹 24롤",
-          "price": "17,990",
-          "listPrice": "32,200",
-          "discount": 44,
-          "meta": "골드박스 34% 판매 중",
-          "desc": "롤당 약 750원, 3겹이라 도톰하고 부드러워요",
-          "url": "https://link.coupang.com/a/iTXhdjKhgG"
+          "emoji": "🧊",
+          "name": "지퍼락 그립앤실 냉동용 지퍼백 중형+대형 160개입",
+          "shortName": "지퍼락 지퍼백 160개입",
+          "price": "15,900",
+          "listPrice": "27,700",
+          "discount": 42,
+          "meta": "와우회원가 · 리뷰 3,651 · 86% 판매됨",
+          "desc": "이중지퍼 냉동용, 1매 99원꼴로 넉넉하게",
+          "url": "https://link.coupang.com/a/i9MXRYearc"
         },
         {
           "id": "c5",
           "emoji": "🥤",
-          "name": "코카콜라 제로 300ml x 24개",
-          "shortName": "코카콜라 제로 300ml x24",
-          "price": "15,000",
-          "listPrice": "25,900",
-          "discount": 42,
-          "meta": "한 캔 625원 · 편의점가 절반 이하",
-          "desc": "냉장고 채워 두면 손님 와도 걱정 없어요",
-          "url": "https://link.coupang.com/a/iTXih7kxWe"
+          "name": "코카콜라 오리지널 무라벨 370ml x 24개",
+          "shortName": "코카콜라 370ml x24",
+          "price": "16,850",
+          "listPrice": "28,600",
+          "discount": 41,
+          "meta": "와우회원가 · 리뷰 4.5만 · 85% 판매됨",
+          "desc": "한 캔 702원꼴, 무라벨이라 분리배출도 간편",
+          "url": "https://link.coupang.com/a/i9MYTlBl2i"
         }
       ]
     },
@@ -79,68 +79,68 @@
       "deals": [
         {
           "id": "t1",
-          "emoji": "🧻",
-          "name": "한예지 페르니 도톰 3겹 화장지 30m 30롤 x 2개 (총 60롤)",
-          "shortName": "한예지 3겹 화장지 60롤",
-          "price": "17,490",
+          "emoji": "🥤",
+          "name": "맥콜 제로슈거 190ml x 30개",
+          "shortName": "맥콜 제로슈거 30캔",
+          "price": "7,900",
           "listPrice": "",
           "discount": 0,
-          "meta": "BEST 1위 · 30일 내 최저가 · 리뷰 4.6(1.2만)",
-          "desc": "내일 도착 · 롤당 292원꼴",
-          "url": "https://toss.shopping/_m/VkMSnzB1",
-          "altUrl": "https://toss.shopping/t/360649189?k=d0a95f99-a799-45d1-9820-1be381be002c&referrer=affiliate"
+          "meta": "BEST 1위 · 리뷰 4.8(4,985) · 30일 내 최저가",
+          "desc": "한 캔 263원꼴 · 내일 도착",
+          "url": "https://toss.shopping/_m/RHOsN5Ks",
+          "altUrl": "https://toss.shopping/t/2611770771?k=43fc0be7-d10b-4a02-8d74-1699286a77a5&referrer=affiliate"
         },
         {
           "id": "t2",
-          "emoji": "🧴",
-          "name": "메르헨트 딥 모이스춰 바세린 바디로션 1L x 2개",
-          "shortName": "메르헨트 바디로션 1L x2",
-          "price": "9,990",
+          "emoji": "💧",
+          "name": "스파클 생수 무라벨 500ml x 40병",
+          "shortName": "스파클 생수 40병",
+          "price": "6,890",
           "listPrice": "",
-          "discount": 0,
-          "meta": "BEST 2위 · 바디로션 1위 · 30일 내 최저가",
-          "desc": "내일 도착 · 1L당 4,995원꼴",
-          "url": "https://toss.shopping/_m/tajki0il",
-          "altUrl": "https://toss.shopping/t/80868249?k=5a61a98d-a410-4dd8-b043-b3ae08f52e4f&referrer=affiliate"
+          "discount": 42,
+          "meta": "BEST 7위 · 42% 특가 · 리뷰 4.8(1.5만)",
+          "desc": "한 병 172원꼴 · 내일 출발",
+          "url": "https://toss.shopping/_m/dEZLf8Qg",
+          "altUrl": "https://toss.shopping/t/130651141?k=f2112323-5e58-44b5-895b-0c348243e9be&referrer=affiliate"
         },
         {
           "id": "t3",
-          "emoji": "🍊",
-          "name": "제주 서귀포 노지 조생 감귤 중대과 10kg 1박스",
-          "shortName": "제주 노지 감귤 10kg",
-          "price": "10,560",
+          "emoji": "💊",
+          "name": "대상 루테인 플러스 30캡슐 x 6박스",
+          "shortName": "대상 루테인 6박스",
+          "price": "13,900",
           "listPrice": "",
           "discount": 0,
-          "meta": "선착순특가 · 리뷰 4.1(367)",
-          "desc": "제철 제주 감귤, 10kg 한 상자",
-          "url": "https://toss.shopping/_m/h4LGB0Jg",
-          "altUrl": "https://toss.shopping/t/2685893899?k=426ccf1f-34fd-4a55-9066-ac426eb3d690&referrer=affiliate"
+          "meta": "BEST 12위 · 리뷰 4.6(6,896) · 30일 내 최저가",
+          "desc": "하루 한 캡슐로 6개월분 · 내일 도착",
+          "url": "https://toss.shopping/_m/5smOGr1k",
+          "altUrl": "https://toss.shopping/t/145144179?k=740ae6e8-4afa-443a-99ee-ae505ab972fb&referrer=affiliate"
         },
         {
           "id": "t4",
-          "emoji": "💧",
-          "name": "에브리워터 무라벨 생수 500ml x 40개",
-          "shortName": "에브리워터 500ml x40",
-          "price": "6,290",
+          "emoji": "🌿",
+          "name": "이장네푸드 진한 들기름 350ml x 2개",
+          "shortName": "이장네푸드 들기름 2병",
+          "price": "11,500",
           "listPrice": "",
-          "discount": 68,
-          "meta": "68% 특가 · 30일 내 최저가 · 리뷰 7.4만",
-          "desc": "한 병 157원꼴 · 무라벨이라 분리배출도 간편",
-          "url": "https://toss.shopping/_m/95TwqBht",
-          "altUrl": "https://toss.shopping/t/56391485?k=696536d3-4d82-4328-8328-3c220a19367d&referrer=affiliate"
+          "discount": 0,
+          "meta": "BEST 9위 · 리뷰 4.6(2,811) · 30일 내 최저가",
+          "desc": "한 병 5,750원꼴 · 나물·김치에 고소하게",
+          "url": "https://toss.shopping/_m/RD3EEOLl",
+          "altUrl": "https://toss.shopping/t/168045229?k=da309df2-a0ff-40fb-b565-c0665c6123fc&referrer=affiliate"
         },
         {
           "id": "t5",
-          "emoji": "🥯",
-          "name": "널담 고단백 배꼽 베이글 맛혼합 10개",
-          "shortName": "널담 고단백 베이글 10개",
-          "price": "9,600",
+          "emoji": "🧻",
+          "name": "블루나 본 물티슈 퓨어 캡형 100매 x 10팩",
+          "shortName": "블루나 물티슈 10팩",
+          "price": "8,590",
           "listPrice": "",
-          "discount": 65,
-          "meta": "65% 특가 · 베이글 1위 · 30일 내 최저가",
-          "desc": "개당 960원 · 리뷰 4.7(2.7만)",
-          "url": "https://toss.shopping/_m/d1cuame9",
-          "altUrl": "https://toss.shopping/t/2413913575?k=308028bc-17a4-436b-b1c8-9e5833b0d243&referrer=affiliate"
+          "discount": 45,
+          "meta": "BEST 14위 · 45% 특가 · 리뷰 4.3(2,937)",
+          "desc": "한 팩 859원꼴 · 저자극 대용량",
+          "url": "https://toss.shopping/_m/H00Rok8z",
+          "altUrl": "https://toss.shopping/t/2602722745?k=4150b1a2-3ae5-4103-9277-8bb337812f1b&referrer=affiliate"
         }
       ]
     }
@@ -150,6 +150,7 @@
     "이 페이지는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   ],
   "tips": [
+    "쿠팡 금액은 와우회원(골드박스) 기준이에요. 비회원은 일반판매가로 조금 더 비쌀 수 있어요.",
     "토스쇼핑 링크는 토스 앱이 설치된 휴대폰에서 가격과 구매 버튼이 보여요.",
     "카카오톡 안에서 링크가 안 열리면 오른쪽 위 ⋯ → '다른 브라우저로 열기'를 눌러 주세요."
   ]
