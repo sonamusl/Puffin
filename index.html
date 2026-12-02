@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘의 핫딜 모음 | 쿠팡·토스쇼핑 특가</title>
+<meta name="description" content="매일 갱신되는 쿠팡·토스쇼핑 생활용품 특가 모음. 쌀·화장지·생수·두유처럼 자주 사는 것만 골라 담았습니다.">
+<meta name="theme-color" content="#171a2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="오늘의 핫딜 모음">
+<meta property="og:description" content="쿠팡·토스쇼핑, 자주 사는 생활용품 특가만 골라 담았어요. 매일 갱신됩니다.">
+<meta property="og:image" content="https://sonamusl.github.io/hotdeal/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://sonamusl.github.io/hotdeal/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<style>
+  :root{
+    --bg:#f4f5f7;
+    --card:#ffffff;
+    --ink:#17181c;
+    --ink-soft:#4b5563;
+    --muted:#8b9099;
+    --line:#e8eaee;
+    --brand:#171a2b;
+    --accent:#ffd43b;
+    --coupang:#e0342b;
+    --toss:#3182f6;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 6px 18px rgba(16,24,40,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f1117;
+      --card:#181b23;
+      --ink:#f2f4f7;
+      --ink-soft:#c3c8d2;
+      --muted:#8b93a3;
+      --line:#262a35;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 20px rgba(0,0,0,.28);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    line-height:1.5;
+    word-break:keep-all;
+  }
+  a{color:inherit}
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px}
+
+  /* header */
+  header.hero{
+    background:radial-gradient(120% 140% at 85% -20%, #4b3f8f 0%, #232244 45%, #171a2b 100%);
+    color:#fff;
+    padding:calc(24px + env(safe-area-inset-top)) 0 40px;
+    position:relative;
+    overflow:hidden;
+  }
+  header.hero::after{
+    content:"";
+    position:absolute;right:-60px;bottom:-90px;
+    width:240px;height:240px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,212,59,.22),rgba(255,212,59,0) 70%);
+  }
+  .kicker{
+    margin:0 0 10px;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:#ffd43b;font-weight:700;
+  }
+  header.hero h1{
+    margin:0;font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800;
+  }
+  .tagline{margin:8px 0 0;font-size:14px;color:#c9cde0}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .hero-chips span{
+    font-size:12px;font-weight:600;color:#e8eaf5;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.16);
+    padding:6px 11px;border-radius:999px;
+  }
+
+  /* price notice */
+  .notice{
+    display:flex;gap:10px;align-items:flex-start;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:3px solid var(--accent);
+    border-radius:12px;
+    padding:13px 14px;
+    margin:-26px 0 18px;
+    position:relative;
+    font-size:12.5px;color:var(--ink-soft);
+    box-shadow:var(--shadow);
+  }
+  .notice b{color:var(--ink)}
+  .notice .ico{font-size:15px;line-height:1.3}
+
+  /* filters */
+  .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{
+    flex:0 0 auto;
+    font:inherit;font-size:13px;font-weight:600;
+    color:var(--ink-soft);background:var(--card);
+    border:1px solid var(--line);border-radius:999px;
+    padding:8px 14px;cursor:pointer;
+    transition:background .15s,color .15s,border-color .15s;
+  }
+  .filters button[aria-pressed="true"]{
+    background:var(--brand);color:#fff;border-color:var(--brand);
+  }
+
+  /* group */
+  .group{margin-bottom:26px}
+  .group[hidden]{display:none}
+  .group-head{display:flex;align-items:center;gap:8px;margin:0 0 10px;padding:0 2px}
+  .group-head h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.01em}
+  .group-head .chip{
+    font-size:11px;font-weight:700;color:var(--muted);
+    border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--card);
+  }
+  .group-head .count{margin-left:auto;font-size:12px;color:var(--muted)}
+
+  /* card */
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:15px;
+    margin-bottom:10px;
+    box-shadow:var(--shadow);
+  }
+  .card-top{display:flex;gap:12px;align-items:flex-start}
+  .thumb{
+    flex:0 0 54px;width:54px;height:54px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:26px;line-height:1;
+    background:linear-gradient(145deg,#f7f8fa,#eef0f4);
+    border-radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    .thumb{background:linear-gradient(145deg,#232734,#1c202b)}
+  }
+  .info{min-width:0;flex:1}
+  .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px}
+  .mall{
+    font-size:10.5px;font-weight:800;letter-spacing:.01em;
+    padding:2px 7px;border-radius:5px;color:#fff;
+  }
+  .mall.coupang{background:var(--coupang)}
+  .mall.toss{background:var(--toss)}
+  .pct{
+    font-size:11px;font-weight:800;color:var(--coupang);
+    background:#fdecea;border-radius:5px;padding:2px 6px;
+  }
+  @media (prefers-color-scheme: dark){ .pct{background:rgba(224,52,43,.18)} }
+  .card h3{
+    margin:0;font-size:14.5px;line-height:1.4;font-weight:700;letter-spacing:-.01em;
+  }
+  .desc{margin:5px 0 0;font-size:12.5px;color:var(--ink-soft)}
+  .price-row{display:flex;align-items:baseline;gap:6px;margin:11px 0 0}
+  .price-row strong{
+    font-size:22px;font-weight:800;letter-spacing:-.02em;
+  }
+  .price-row .won{font-size:14px;font-weight:700;margin-left:-3px}
+  .price-row s{font-size:12px;color:var(--muted);margin-left:2px}
+  .meta{margin:4px 0 0;font-size:12px;color:var(--muted)}
+  .actions{display:flex;gap:8px;margin-top:12px}
+  .btn{
+    flex:1 1 auto;
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    font:inherit;font-size:13.5px;font-weight:700;
+    padding:11px 12px;border-radius:11px;
+    border:1px solid transparent;text-decoration:none;
+    cursor:pointer;
+  }
+  .btn.primary{color:#fff;background:var(--coupang)}
+  .btn.primary.toss{background:var(--toss)}
+  .btn.ghost{
+    flex:0 0 auto;min-width:96px;
+    background:transparent;color:var(--ink-soft);border-color:var(--line);
+  }
+  .btn:active{transform:scale(.99)}
+  .alt{
+    margin:8px 0 0;font-size:11.5px;color:var(--muted);text-align:right;
+  }
+  .alt a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px}
+
+  /* footer */
+  .share-all{
+    width:100%;font:inherit;font-size:13.5px;font-weight:700;
+    color:var(--ink);background:var(--card);
+    border:1px dashed var(--line);border-radius:12px;
+    padding:13px;margin:0 0 26px;cursor:pointer;
+  }
+  footer{
+    background:var(--card);
+    border-top:1px solid var(--line);
+    padding:22px 0 calc(30px + env(safe-area-inset-bottom));
+    margin-top:10px;
+  }
+  footer h2{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.06em;margin:0 0 8px}
+  footer ul{margin:0 0 14px;padding-left:16px}
+  footer li{font-size:12px;color:var(--ink-soft);margin-bottom:5px}
+  footer .foot-note{font-size:11.5px;color:var(--muted);line-height:1.6;margin:0}
+  .disclosure{
+    font-size:12px;color:var(--ink-soft);
+    background:var(--bg);border-radius:10px;padding:12px 13px;margin:0 0 14px;
+  }
+  .disclosure p{margin:0}
+  .disclosure p + p{margin-top:6px}
+
+  /* toast */
+  #toast{
+    position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));
+    transform:translate(-50%,16px);
+    background:rgba(23,26,43,.94);color:#fff;
+    font-size:13px;font-weight:600;
+    padding:11px 18px;border-radius:999px;
+    opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+    z-index:50;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .loading{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
+  .error{
+    padding:18px;border-radius:12px;background:var(--card);
+    border:1px solid var(--line);font-size:13px;color:var(--ink-soft);
+  }
+  .error button{
+    margin-top:10px;font:inherit;font-size:13px;font-weight:700;
+    padding:9px 14px;border-radius:9px;border:1px solid var(--line);
+    background:var(--bg);color:var(--ink);cursor:pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">HOT DEAL · 매일 갱신</p>
+    <h1 id="site-title">오늘의 핫딜</h1>
+    <p class="tagline" id="tagline">쿠팡·토스쇼핑, 자주 사는 것만 골라 담았어요</p>
+    <div class="hero-chips">
+      <span id="updated">업데이트 확인 중</span>
+      <span id="count">불러오는 중</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="notice" id="price-notice" hidden>
+    <span class="ico">⚠️</span>
+    <span><b>가격은 바뀔 수 있어요.</b> <span id="price-note"></span></span>
+  </div>
+
+  <div class="filters" id="filters" aria-label="몰 선택"></div>
+
+  <div id="list"><div class="loading">특가 목록을 불러오는 중…</div></div>
+
+  <button class="share-all" id="copy-all" type="button" hidden>📋 오늘 목록 전체 문구 복사</button>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>꼭 확인해 주세요</h2>
+    <div class="disclosure" id="disclosure"></div>
+    <ul id="tips"></ul>
+    <p class="foot-note">가격·재고·배송 정보는 판매처 사정에 따라 실시간으로 바뀌며, 이 페이지의 금액은 표시된 확인 시점 기준입니다. 구매 결정 전 판매처 페이지의 최종 금액을 확인해 주세요.</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="wrap" style="padding-top:16px">
+    <div class="error">이 페이지는 상품 목록을 불러오기 위해 자바스크립트를 사용합니다. 브라우저에서 자바스크립트를 켜 주세요.</div>
+  </div>
+</noscript>
+
+<script>
+(function () {
+  "use strict";
+
+  var MALL = {
+    coupang: { label: "쿠팡", cta: "쿠팡에서 보기", cls: "coupang" },
+    toss:    { label: "토스쇼핑", cta: "토스에서 보기", cls: "toss" }
+  };
+  var COUPANG_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";
+  var TOSS_DISCLOSURE = "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";
+
+  var DATA = null;
+  var listEl = document.getElementById("list");
+  var filtersEl = document.getElementById("filters");
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function won(v) {
+    if (v === "" || v == null) return "";
+    return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "원";
+  }
+  function dateKo(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    if (!m) return iso || "";
+    return m[1] + "." + m[2] + "." + m[3];
+  }
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 2200);
+  }
+  function copy(text, okMsg) {
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      toast(ok ? okMsg : "복사가 안 됐어요. 길게 눌러 복사해 주세요.");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast(okMsg); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function sectionById(id) {
+    if (!DATA) return null;
+    for (var i = 0; i < DATA.sections.length; i++) {
+      if (DATA.sections[i].id === id) return DATA.sections[i];
+    }
+    return null;
+  }
+
+  function postText(section, d) {
+    var mall = MALL[section.id] || { label: section.label };
+    var lines = [];
+    lines.push((d.emoji ? d.emoji + " " : "") + "오늘의 핫딜 · " + d.name);
+    lines.push("");
+    if (d.discount && d.listPrice) {
+      lines.push("💰 " + won(d.price) + " (" + d.discount + "% 할인 · 정가 " + won(d.listPrice) + ")");
+    } else if (d.discount) {
+      lines.push("💰 " + won(d.price) + " (" + d.discount + "% 특가)");
+    } else {
+      lines.push("💰 " + won(d.price));
+    }
+    if (d.desc) lines.push("✅ " + d.desc);
+    if (d.meta) lines.push("🔥 " + d.meta);
+    lines.push("");
+    lines.push("🛒 " + d.url);
+    lines.push("");
+    lines.push(section.id === "coupang" ? COUPANG_DISCLOSURE : TOSS_DISCLOSURE);
+    return lines.join("\n");
+  }
+
+  function cardHtml(section, d) {
+    var mall = MALL[section.id] || { label: section.label, cta: "보러 가기", cls: "" };
+    var pct = d.discount ? '<span class="pct">' + d.discount + "%</span>" : "";
+    var list = d.listPrice ? "<s>" + won(d.listPrice) + "</s>" : "";
+    var alt = d.altUrl
+      ? '<p class="alt">카카오톡에서 안 열리면 <a href="' + esc(d.altUrl) + '" target="_blank" rel="noopener noreferrer sponsored">직접 링크</a></p>'
+      : "";
+    return '' +
+      '<article class="card" data-id="' + esc(d.id) + '">' +
+        '<div class="card-top">' +
+          '<div class="thumb" aria-hidden="true">' + esc(d.emoji || "🛍️") + "</div>" +
+          '<div class="info">' +
+            '<div class="badges"><span class="mall ' + mall.cls + '">' + esc(mall.label) + "</span>" + pct + "</div>" +
+            "<h3>" + esc(d.name) + "</h3>" +
+            (d.desc ? '<p class="desc">' + esc(d.desc) + "</p>" : "") +
+          "</div>" +
+        "</div>" +
+        '<div class="price-row"><strong>' + esc(String(d.price).replace(/\B(?=(\d{3})+(?!\d))/g, ",")) + '</strong><span class="won">원</span>' + list + "</div>" +
+        (d.meta ? '<p class="meta">' + esc(d.meta) + "</p>" : "") +
+        '<div class="actions">' +
+          '<a class="btn primary ' + mall.cls + '" href="' + esc(d.url) + '" target="_blank" rel="noopener noreferrer sponsored">' + esc(mall.cta) + " ↗</a>" +
+          '<button class="btn ghost" type="button" data-copy="' + esc(d.id) + '">문구 복사</button>' +
+        "</div>" +
+        alt +
+      "</article>";
+  }
+
+  function render() {
+    document.title = DATA.siteTitle + " | 쿠팡·토스쇼핑 특가";
+    document.getElementById("site-title").textContent = DATA.siteTitle;
+    document.getElementById("tagline").textContent = DATA.tagline;
+
+    var total = DATA.sections.reduce(function (n, s) { return n + s.deals.length; }, 0);
+    document.getElementById("updated").textContent = "업데이트 " + dateKo(DATA.updatedAt);
+    document.getElementById("count").textContent = "특가 " + total + "개";
+
+    if (DATA.priceNote) {
+      document.getElementById("price-note").textContent = DATA.priceNote;
+      document.getElementById("price-notice").hidden = false;
+    }
+
+    // filters
+    var f = ['<button type="button" data-filter="all" aria-pressed="true">전체</button>'];
+    DATA.sections.forEach(function (s) {
+      f.push('<button type="button" data-filter="' + esc(s.id) + '" aria-pressed="false">' + esc(s.label) + "</button>");
+    });
+    filtersEl.innerHTML = f.join("");
+
+    // groups
+    listEl.innerHTML = DATA.sections.map(function (s) {
+      return '<section class="group" data-group="' + esc(s.id) + '">' +
+        '<div class="group-head"><h2>' + esc(s.label) + "</h2>" +
+        (s.badge ? '<span class="chip">' + esc(s.badge) + "</span>" : "") +
+        '<span class="count">' + s.deals.length + "개</span></div>" +
+        s.deals.map(function (d) { return cardHtml(s, d); }).join("") +
+        "</section>";
+    }).join("");
+
+    // footer
+    document.getElementById("disclosure").innerHTML =
+      (DATA.notices || []).map(function (n) { return "<p>" + esc(n) + "</p>"; }).join("");
+    document.getElementById("tips").innerHTML =
+      (DATA.tips || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
+
+    document.getElementById("copy-all").hidden = total === 0;
+  }
+
+  function applyFilter(id) {
+    var groups = listEl.querySelectorAll(".group");
+    for (var i = 0; i < groups.length; i++) {
+      groups[i].hidden = (id !== "all" && groups[i].getAttribute("data-group") !== id);
+    }
+    var btns = filtersEl.querySelectorAll("button");
+    for (var j = 0; j < btns.length; j++) {
+      btns[j].setAttribute("aria-pressed", btns[j].getAttribute("data-filter") === id ? "true" : "false");
+    }
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var fbtn = t.closest("[data-filter]");
+    if (fbtn) { applyFilter(fbtn.getAttribute("data-filter")); return; }
+
+    var cbtn = t.closest("[data-copy]");
+    if (cbtn) {
+      var id = cbtn.getAttribute("data-copy");
+      for (var i = 0; i < DATA.sections.length; i++) {
+        var s = DATA.sections[i];
+        for (var j = 0; j < s.deals.length; j++) {
+          if (s.deals[j].id === id) {
+            copy(postText(s, s.deals[j]), "카톡방에 붙여넣을 문구를 복사했어요");
+            return;
+          }
+        }
+      }
+      return;
+    }
+
+    if (t.closest("#copy-all")) {
+      var blocks = DATA.sections.map(function (s) {
+        return s.deals.map(function (d) { return postText(s, d); }).join("\n\n");
+      });
+      copy(blocks.join("\n\n ——— \n\n"), "오늘 목록 전체 문구를 복사했어요");
+    }
+  });
+
+  function load() {
+    listEl.innerHTML = '<div class="loading">특가 목록을 불러오는 중…</div>';
+    fetch("deals.json?v=" + Date.now(), { cache: "no-store" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        DATA = data;
+        render();
+      })
+      .catch(function (err) {
+        listEl.innerHTML = '<div class="error">목록을 불러오지 못했어요. (' + esc(err.message) + ")<br>" +
+          "잠시 뒤 다시 시도해 주세요." +
+          '<br><button type="button" id="retry">다시 시도</button></div>';
+        var rb = document.getElementById("retry");
+        if (rb) rb.addEventListener("click", load);
+      });
+  }
+
+  load();
+})();
+</script>
+</body>
+</html>
